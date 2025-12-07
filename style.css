@@ -81,6 +81,18 @@ ul a:hover{
     cursor: pointer;
     color: white;
 }
+@media (max-width: 768px){
+  header{
+    flex-direction: column;
+    gap: 10px;
+  }}
+
+
+    @media (max-width: 500px){
+  .content h2{
+    font-size: 35px;
+  }}
+
 
 
     
